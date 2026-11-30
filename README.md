@@ -70,7 +70,7 @@ NoSQL-DBMS-Lab-Ayush/
 
 Screenshots of the MongoDB Atlas database, executed queries and output:
 
-[View Execution Screenshots](https://drive.google.com/drive/folders/14nVQ2QAzLhmfQWJl6yQtFJxLXcpKV1W_?usp=sharing)
+[View Execution Screenshots](https://drive.google.com/drive/folders/1DT1di5YON-8_W3J6-sdegPHn7MUgS5Wr)
 
 **Student:** Ayush Iyer  
 **USN:** 1BF25CS059
