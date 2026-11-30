@@ -1,9 +1,7 @@
-// Week 09: Restaurant database
-// Student: Ayush Iyer | USN: 1BF25CS059
+
 
 use("1BF25CS059");
 
-// Reset the collection so the script can be safely re-run.
 db.restaurants.drop();
 db.createCollection("restaurants");
 
@@ -20,26 +18,24 @@ db.restaurants.insertMany([
   { restaurant_id: "3010", name: "Cafe Coffee", borough: "Brooklyn", cuisine: "Cafe", address: { zipcode: "10015" }, grades: [{ score: 2 }, { score: 4 }] }
 ]);
 
-// 1. Display every restaurant document.
+
 db.restaurants.find();
 
-// 2. Sort restaurant names in descending alphabetical order.
+
 db.restaurants.find({}, { _id: 0, name: 1, borough: 1 }).sort({ name: -1 });
 
-// 3. Find restaurants with at least one grade score <= 10.
 db.restaurants.find(
   { "grades.score": { $lte: 10 } },
   { _id: 0, restaurant_id: 1, name: 1, borough: 1, cuisine: 1 }
 );
 
-// 4. Calculate the average grade score for each restaurant.
+
 db.restaurants.aggregate([
   { $unwind: "$grades" },
   { $group: { _id: "$name", average_score: { $avg: "$grades.score" } } },
   { $sort: { _id: 1 } }
 ]);
 
-// 5. Find restaurants whose ZIP code starts with 10.
 db.restaurants.find(
   { "address.zipcode": /^10/ },
   { _id: 0, name: 1, address: 1 }
