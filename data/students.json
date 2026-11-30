@@ -1,0 +1,37 @@
+[
+  {
+    "Rollno": 10,
+    "Name": "ABC",
+    "Age": 20,
+    "ContactNo": "9876543210",
+    "Email_Id": "abc@gmail.com"
+  },
+  {
+    "Rollno": 11,
+    "Name": "ABC",
+    "Age": 21,
+    "ContactNo": "9876543211",
+    "Email_Id": "abc11@gmail.com"
+  },
+  {
+    "Rollno": 12,
+    "Name": "Rahul",
+    "Age": 22,
+    "ContactNo": "9876543212",
+    "Email_Id": "rahul@gmail.com"
+  },
+  {
+    "Rollno": 13,
+    "Name": "Priya",
+    "Age": 19,
+    "ContactNo": "9876543213",
+    "Email_Id": "priya@gmail.com"
+  },
+  {
+    "Rollno": 14,
+    "Name": "Arjun",
+    "Age": 23,
+    "ContactNo": "9876543214",
+    "Email_Id": "arjun@gmail.com"
+  }
+]
