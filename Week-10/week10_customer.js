@@ -1,5 +1,4 @@
-// Week 10: Customer database
-// Student: Ayush Iyer | USN: 1BF25CS059
+
 
 use("1BF25CS059");
 db.Customers.drop();
@@ -15,10 +14,10 @@ db.Customers.insertMany([
   { Cust_id: 105, Acc_Bal: 3000, Acc_Type: "S" }
 ]);
 
-// 1. Display all customer documents.
+
 db.Customers.find();
 
-// 2. For type Z, calculate each customer's total balance and retain totals > 1200.
+
 db.Customers.aggregate([
   { $match: { Acc_Type: "Z" } },
   { $group: { _id: "$Cust_id", total_balance: { $sum: "$Acc_Bal" } } },
@@ -26,7 +25,7 @@ db.Customers.aggregate([
   { $sort: { _id: 1 } }
 ]);
 
-// 3. Calculate each customer's minimum and maximum balance.
+
 db.Customers.aggregate([
   {
     $group: {
@@ -38,7 +37,4 @@ db.Customers.aggregate([
   { $sort: { _id: 1 } }
 ]);
 
-// 4. Export the Customers collection as CSV using Compass:
-//    select Customers -> Export Collection -> CSV.
-// 5. Import data/customers.csv using Compass:
-//    select the target database -> Add Data -> Import File.
+
